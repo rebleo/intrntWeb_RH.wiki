@@ -1,6 +1,6 @@
-##### Monday January 21
+##### Class 3 - Monday January 21
 
 
 ***
 
-##### Thursday January 24
+##### Class 4Thursday January 24
