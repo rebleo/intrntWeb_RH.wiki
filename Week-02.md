@@ -7,6 +7,9 @@ No class - Happy MLK Day!
 ###### In Class:
 
 ###### Student Work:
+* Rebecca - [my great website](http://www.github.com/rebleo)
+* student 2
+* student 3
 
 ###### Assignment:
 * For Monday:
