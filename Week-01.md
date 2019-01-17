@@ -10,8 +10,24 @@
 * Download a txt editor like [Atom](https://atom.io/) or [Sublime](https://www.sublimetext.com/). Make sure you have it installed on your machine before class tomorrow
 
 ***
+##### Resources:
+* [MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
+* [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
+* [div: Content Division Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
+* HTML Inputs:
+  * [Form Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
+  * [Text Input](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)
+  * [Checkbox](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox)
+  * [Select](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/select)
+  * [Radio Buttons](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio)
+  * [Menu List](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/menulist)
+  * [Option](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/option)
+  * [Submit](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/submit)
+  * [HMTL + Medial Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
+* [HTML 5 Cheat Sheet](https://websitesetup.org/html5-cheat-sheet/)
+* [Lynda - HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
+***
 
-##### Class 2 - Thursday January 17
 ##### Class 2 - Thursday January 17
 ###### In Class:
 * Intro Review: What is the Web?
