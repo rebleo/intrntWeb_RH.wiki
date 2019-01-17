@@ -3,7 +3,6 @@
 * Intro to Course, Class Participants & Instructor   
 * What is the WWW
 * GitHub, Markdown + the Class Wiki
-* Workflow + Directory (File Path) Organization: Text Editor, Running a Local Server HTTP server + the Browser
 
 ###### Assignment:
 * Create a GitHub account and sign up for the [GitHub Student Developer Pack](https://education.github.com/pack). Email me your username before 2pm tomorrow + be sure to respond to my invitation to collaborate. If you are already familiar w/ Github - your assignment is to create + maintain a repo specifically for this class.
