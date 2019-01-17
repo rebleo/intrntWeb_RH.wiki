@@ -3,4 +3,4 @@
 
 ***
 
-##### Class 4Thursday January 24
+##### Class 4 - Thursday January 24
