@@ -7,12 +7,10 @@ No class - Happy MLK Day!
 ###### In Class:
 
 ###### Student Work:
-* Rebecca - [my great website](http://www.github.com/rebleo)
+* Rebecca - [my great website](https://github.com/rebleo/intrntWeb_RH/wiki/Week-01)
 * student 2
 * student 3
 
 ###### Assignment:
 * For Monday:
   * Read: [Evolution of The Web](http://evolutionofweb.appspot.com/)
-* For Thursday:
-  * Create a ...
