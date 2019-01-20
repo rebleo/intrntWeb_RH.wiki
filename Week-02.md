@@ -7,9 +7,8 @@ No class - Happy MLK Day!
 ###### In Class:
 
 ###### Student Work:
-* Rebecca - [my great website](https://github.com/rebleo/intrntWeb_RH/wiki/Week-01)
-* student 2
-* student 3
+* Kevin Ho - [Assignment 1](http://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/assignment1/)
+
 
 ###### Assignment:
 * For Monday:
