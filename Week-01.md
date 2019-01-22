@@ -34,6 +34,7 @@
 * HTML Lecture
 * Demo: WebDev Workflow: Directory (File Path) Organization, Text Editor, Running a Local HTTP server + the Browser
 * Demo: ssh, sftp + your Storm Server
+* [Class Notes](https://github.com/rebleo/intrntWeb_RH/blob/master/week01/week1.pdf)
 
 ###### Assignment:
 * For Thursday:
