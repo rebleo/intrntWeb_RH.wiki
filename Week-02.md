@@ -13,7 +13,7 @@ No class - Happy MLK Day!
   * [Dive into HTML 5](http://diveinto.html5doctor.com/) - Mark Pilgrim (extensive text on history, hows + whys of HTML 5)
   * [MDN HTML Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
   * [Custom HTML Elements](https://html.spec.whatwg.org/multipage/custom-elements.html#custom-elements)
-
+***
 ##### Class 3 - Thursday January 24
 ###### In Class:
 * Review HW
