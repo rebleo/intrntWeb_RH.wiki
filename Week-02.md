@@ -26,6 +26,7 @@ No class - Happy MLK Day!
 * Michael Casale - [Assignment 1](http://storm.cis.fordham.edu/~mcasale7/)
 * Judy Mei - [Assignment 1](http://storm.cis.fordham.edu/~jmei/WebProjects/Project1-ReadingResponse/)
 * Bridget White - [Assignment 1](http://storm.cis.fordham.edu/~bwhite/webpageAssignment1.html)
+* Sumaia Akhand - [Website](http://storm.cis.fordham.edu/~suakhand/week1/)
 
 ###### Assignment:
 * For Monday:
