@@ -13,6 +13,12 @@ No class - Happy MLK Day!
   * [Dive into HTML 5](http://diveinto.html5doctor.com/) - Mark Pilgrim (extensive text on history, hows + whys of HTML 5)
   * [MDN HTML Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
   * [Custom HTML Elements](https://html.spec.whatwg.org/multipage/custom-elements.html#custom-elements)
+* Intro CSS
+  * [CSS Syntax Validation](https://jigsaw.w3.org/css-validator/#validate_by_uri)
+  * MDN - [Intro CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3)
+  * MDN - [Simple Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Simple_selectors)
+  * MDN - [Nesting Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Combinators_and_multiple_selectors)
+  * MDN - [Attribute Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Attribute_selectors)
 ***
 ##### Class 3 - Thursday January 24
 ###### In Class:
