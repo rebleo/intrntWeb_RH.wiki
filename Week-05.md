@@ -1,6 +1,6 @@
-##### Class 9 - Monday February 11
+##### Class 8 - Monday February 11
 
 
 ***
 
-##### Class 10 - Thursday February 14
+##### Class 9 - Thursday February 14
