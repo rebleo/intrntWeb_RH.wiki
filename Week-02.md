@@ -37,6 +37,7 @@ No class - Happy MLK Day!
 * Marc Bedoya - [Assignment 1](http://storm.cis.fordham.edu/~mbedoya/web.html)
 * Muen Chen - [Assignment 1](http://storm.cis.fordham.edu/~muchen/)
 * Stephanie Plaza - [Assignment 1](http://storm.cis.fordham.edu/~splaza2/jan17.html)
+* George Makris - [Assignment 1](http://storm.cis.fordham.edu/~gmakris/IntAndWeb/assignment1.html)
 
 ###### Assignment:
 * For Monday:
