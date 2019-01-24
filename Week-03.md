@@ -6,12 +6,10 @@
 
 ###### Resources:
 *
-###### Homework:
-
 
 ***
 
 ##### Class 5 - Thursday January 31
 ###### In Class:
-###### Resources:
+###### Intro to CSS HW:
 ###### Homework:
