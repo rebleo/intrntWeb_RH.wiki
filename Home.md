@@ -3,7 +3,7 @@ Student Class Websites
 * Sumaia
 * Marc
 * Michael
-* Muen
+* [Muen](<link rel="stylesheet" href="/~muchen/birding_blog/birding_blog.css">)
 * Kevin
 * Ish
 * Azhar
