@@ -2,6 +2,17 @@
 No class - Happy MLK Day!
 
 ***
+##### Resources:
+* File / URL Paths
+  * [Absolute vs. Relative File Paths](https://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
+  * [Navigating File Paths w/ Unix](https://swcarpentry.github.io/shell-novice/02-filedir/)
+* Advanced HTML
+  * [W3C Recommended HTML 5.2 Standards](https://www.w3.org/TR/html/)
+  * [Living Standard HTML](https://html.spec.whatwg.org/)
+  * [Can I Use ...](https://caniuse.com/)
+  * [Dive into HTML 5](http://diveinto.html5doctor.com/) - Mark Pilgrim (extensive text on history, hows + whys of HTML 5)
+  * [MDN HTML Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+  * [Custom HTML Elements](https://html.spec.whatwg.org/multipage/custom-elements.html#custom-elements)
 
 ##### Class 3 - Thursday January 24
 ###### In Class:
