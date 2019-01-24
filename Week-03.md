@@ -11,5 +11,9 @@
 
 ##### Class 5 - Thursday January 31
 ###### In Class:
+* 
+*
 ###### Intro to CSS HW:
+* [Rebecca](http://storm.cis.fordham.edu/~rleopold/week03/)
+
 ###### Homework:
