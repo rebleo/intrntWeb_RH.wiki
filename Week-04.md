@@ -1,6 +1,6 @@
-##### Class 7 - Monday February 4
+##### Class 6 - Monday February 4
 
 
 ***
 
-##### Class 8 - Thursday February 7
+##### Class 7 - Thursday February 7
