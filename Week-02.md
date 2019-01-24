@@ -36,6 +36,7 @@ No class - Happy MLK Day!
 * Ruslan Karimov - [Assignment 1](http://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/assignment1/)
 * Marc Bedoya - [Assignment 1](http://storm.cis.fordham.edu/~mbedoya/web.html)
 * Muen Chen - [Assignment 1](http://storm.cis.fordham.edu/~muchen/)
+* Stephanie Plaza - [Assignment 1](http://storm.cis.fordham.edu/~splaza2/jan17.html)
 
 ###### Assignment:
 * For Monday:
