@@ -3,7 +3,7 @@ Student Class Websites
 * Sumaia
 * Marc
 * Michael
-* Muen - [storm](<link rel="stylesheet" href="/~muchen/birding_blog/birding_blog.css">)
+* [Muen](http://storm.cis.fordham.edu/~muchen/)
 * Kevin
 * Ish
 * Azhar
