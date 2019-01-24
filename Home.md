@@ -1,32 +1,21 @@
 Student Class Websites
 * Professor Leopold - [Rebecca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
-* Justin
-* Saad
-* Oscar
-* Julian
-* Andrew
-* Joshua
-* Ismum
-* Chase
-* Elle (Zixuan)
-* Mollie
-* Alex
-* Shormie
-* Maneesh
-* Cecil
-* John
-* Aram
-* Nina
+* Sumaia
+* Marc
 * Michael
-* Alexis
-* Elizabeth
-* Steven
-* Tyler
-* Nevien
-* Matthew
-* Ben
-* Conway
-* jack(Guangning)
-* Daisy (Lanqing)
-* Yihan
-* Jia Rui
+* Muen
+* Kevin
+* Ish
+* Azhar
+* Kelly (Kai Li)
+* Ruslan
+* John
+* George
+* Judy
+* Stephanie
+* Ashley
+* Chris
+* Hannah
+* Briana
+* Bridget
+* Md
