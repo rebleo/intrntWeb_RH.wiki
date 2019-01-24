@@ -28,6 +28,7 @@ No class - Happy MLK Day!
 * Intro to CSS
 
 ###### Student Work:
+
 * Kevin Ho - [Assignment 1](http://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/assignment1/)
 * Michael Casale - [Assignment 1](http://storm.cis.fordham.edu/~mcasale7/)
 * Judy Mei - [Assignment 1](http://storm.cis.fordham.edu/~jmei/WebProjects/Project1-ReadingResponse/)
@@ -38,6 +39,7 @@ No class - Happy MLK Day!
 * Muen Chen - [Assignment 1](http://storm.cis.fordham.edu/~muchen/)
 * Stephanie Plaza - [Assignment 1](http://storm.cis.fordham.edu/~splaza2/jan17.html)
 * George Makris - [Assignment 1](http://storm.cis.fordham.edu/~gmakris/IntAndWeb/assignment1.html)
+* Ishtiaq Iqbal - [Assignment 1]https://iiqbal1.github.io/CISC-2350-R01/Midterms/week1.html
 
 ###### Assignment:
 * For Monday:
