@@ -16,6 +16,10 @@ No class - Happy MLK Day!
 
 ##### Class 3 - Thursday January 24
 ###### In Class:
+* Review HW
+* Review WebDev Workflow
+* Publishing yr Page Storm Server and SSH + SFTP
+* Intro to CSS
 
 ###### Student Work:
 * Kevin Ho - [Assignment 1](http://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/assignment1/)
