@@ -1,4 +1,4 @@
-##### Class 5 - Monday January 28
+##### Class 4 - Monday January 28
 ###### In Class:
 * HTML History
 * Intro to Web Design
@@ -11,7 +11,7 @@
 
 ***
 
-##### Class 6 - Thursday January 31
+##### Class 5 - Thursday January 31
 ###### In Class:
 ###### Resources:
 ###### Homework:
