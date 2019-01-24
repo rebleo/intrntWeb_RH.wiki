@@ -40,6 +40,7 @@ No class - Happy MLK Day!
 * Stephanie Plaza - [Assignment 1](http://storm.cis.fordham.edu/~splaza2/jan17.html)
 * George Makris - [Assignment 1](http://storm.cis.fordham.edu/~gmakris/IntAndWeb/assignment1.html)
 * Ishtiaq Iqbal - [Assignment 1](https://iiqbal1.github.io/CISC-2350-R01/Midterms/week1.html)
+* Hannah Truelson- [Assignment 1](https://storm.cis.fordham.edu/~htruelson/Internetweb/HW1/)
 
 ###### Assignment:
 * For Monday:
