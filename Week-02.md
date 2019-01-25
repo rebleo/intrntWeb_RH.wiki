@@ -26,7 +26,8 @@ No class - Happy MLK Day!
 * Prototyping: WebDev Workflow
 * Publishing: yr Storm Server, SSH or SFTP
 * Intro to CSS
-
+* [Class Notes](https://github.com/rebleo/intrntWeb_RH/blob/master/week02/week2.pdf)
+* [Installing Python on PC Notes](https://github.com/rebleo/intrntWeb_RH/blob/master/week02/week2windows.pdf)
 ###### Student Work:
 
 * Kevin Ho - [Assignment 1](http://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/assignment1/)
