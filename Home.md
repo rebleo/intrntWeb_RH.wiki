@@ -7,7 +7,7 @@ Student Class Websites
 * Kevin
 * Ish
 * Azhar
-* Kelly (Kai Li)
+* [Kelly (Kai Li)](http://storm.cis.fordham.edu/~kljin/main.html)
 * Ruslan
 * John
 * George
