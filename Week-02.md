@@ -28,6 +28,11 @@ No class - Happy MLK Day!
 * Intro to CSS
 * [Class Notes](https://github.com/rebleo/intrntWeb_RH/blob/master/week02/week2.pdf)
 * [Installing Python on PC Notes](https://github.com/rebleo/intrntWeb_RH/blob/master/week02/week2windows.pdf)
+
+###### Special Note Moving Forward:
+* If you email me, please include [RH] in the subject line of your email. 
+* If you see a link on the wiki is either broken or directs to the LC section of this class please let me know! 
+* thanks!
 ###### Student Work:
 
 * Kevin Ho - [Assignment 1](http://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/assignment1/)
