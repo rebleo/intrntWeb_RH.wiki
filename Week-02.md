@@ -49,7 +49,6 @@ No class - Happy MLK Day!
 * Hannah Truelson- [Assignment 1](https://storm.cis.fordham.edu/~htruelson/Internetweb/HW1/)
 * Azhar Jillani - [Assignment 1](http://storm.cis.fordham.edu/~ajillani/Internet_Web/hw%231Azhar.html)
 * Kai Li Jin - [Assignment 1](http://storm.cis.fordham.edu/~kljin/Homework1.html)
-* Md Zaman - [Assignment 1] (https://mzaman4.github.io/CISC3300/Week%201/longlive.html)
 
 ###### Assignment:
 * For Monday:
