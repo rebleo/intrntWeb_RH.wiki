@@ -4,7 +4,7 @@ Student Class Websites
 * Marc
 * Michael
 * [Muen](http://storm.cis.fordham.edu/~muchen/)
-* Kevin
+* [Kevin](http://storm.cis.fordham.edu/~kevinho/)
 * Ish
 * Azhar
 * [Kelly (Kai Li)](http://storm.cis.fordham.edu/~kljin/main.html)
