@@ -1,7 +1,7 @@
 Student Class Websites
 * Professor Leopold - [Rebecca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * Sumaia
-* Marc
+* [Marc](http://storm.cis.fordham.edu/~mbedoya/homepage.html)
 * Michael
 * [Muen](http://storm.cis.fordham.edu/~muchen/)
 * [Kevin](http://storm.cis.fordham.edu/~kevinho/)
