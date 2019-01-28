@@ -2,7 +2,7 @@ Student Class Websites
 * Professor Leopold - [Rebecca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * [Sumaia](http://storm.cis.fordham.edu/~suakhand/CS%20-%203300/main.html)
 * [Marc](http://storm.cis.fordham.edu/~mbedoya/homepage.html)
-* Michael
+* [Michael] (http://storm.cis.fordham.edu/~mcasale7)
 * [Muen](http://storm.cis.fordham.edu/~muchen/)
 * [Kevin](http://storm.cis.fordham.edu/~kevinho/)
 * Ish
