@@ -14,7 +14,7 @@ Student Class Websites
 * Judy
 * [Stephanie](http://storm.cis.fordham.edu/~splaza2/homesite.html)
 * Ashley
-* Chris
+* Chris - [a;ldkjf;aklj]
 * [Hannah](http://storm.cis.fordham.edu/~htruelson/Internetweb)
 * Briana
 * Bridget
