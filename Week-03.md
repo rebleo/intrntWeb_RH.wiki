@@ -11,6 +11,16 @@
   * [CSS Padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding#Syntax)
   * [CSS Flexbox](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
   * [MDN Centering an Element](https://developer.mozilla.org/en-US/docs/Web/CSS/Layout_cookbook/Center_an_element)
+  * MDN - [Intro CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3)
+  * MDN - [Simple Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Simple_selectors)
+  * MDN - [Nesting Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Combinators_and_multiple_selectors)
+  * MDN - [Attribute Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Attribute_selectors)
+  * MDN - [Psuedo-Classes](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Pseudo-classes_and_pseudo-elements)
+  * HTML Dog - [CSS3 Properties](http://www.htmldog.com/references/css/properties/)
+  * MDN [Size/Length](https://developer.mozilla.org/en-US/docs/Web/CSS/length) 
+  * MDN - [Styling Boxes](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_boxes)
+  * MDN - [CSS Positioning](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning)
+  * MDN - [More Floating Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
 
 ##### HW:
 * [For Thursday](https://github.com/rebleo/intrntWeb_RH/wiki/Week-02#assignment) - Please post your work to the wiki before 12pm Thursday January 31st.
