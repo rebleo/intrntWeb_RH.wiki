@@ -12,7 +12,7 @@ Student Class Websites
 * John
 * George
 * Judy
-* Stephanie
+* [Stephanie](http://storm.cis.fordham.edu/~splaza2/homesite.html)
 * Ashley
 * Chris
 * Hannah
