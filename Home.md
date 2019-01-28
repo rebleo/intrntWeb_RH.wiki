@@ -6,7 +6,7 @@ Student Class Websites
 * [Muen](http://storm.cis.fordham.edu/~muchen/)
 * [Kevin](http://storm.cis.fordham.edu/~kevinho/)
 * Ish
-* Azhar
+* [Azhar](http://storm.cis.fordham.edu/~ajillani/Internet_Web/homepage.html)
 * [Kelly (Kai Li)](http://storm.cis.fordham.edu/~kljin/main.html)
 * Ruslan
 * John
