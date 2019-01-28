@@ -4,6 +4,7 @@
 * Intro to Web Design
 * CSS Ids + Classes
 * CSS Box Model
+* [Class Notes](https://github.com/rebleo/intrntWeb_RH/blob/master/week03/week03.pdf)
 
 ###### Resources:
 * CSS:
@@ -27,8 +28,9 @@
 ***
 
 ##### Class 5 - Thursday January 31
+* Discuss Class Sites
+* CSS -
+
 
 ###### Intro to CSS HW:
 * [Rebecca](http://storm.cis.fordham.edu/~rleopold/spring2019/week03/)
-
-###### Homework:
