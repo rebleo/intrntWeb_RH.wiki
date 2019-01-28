@@ -45,7 +45,7 @@ No class - Happy MLK Day!
 * Muen Chen - [Assignment 1](http://storm.cis.fordham.edu/~muchen/)
 * Stephanie Plaza - [Assignment 1](http://storm.cis.fordham.edu/~splaza2/jan17.html)
 * George Makris - [Assignment 1](http://storm.cis.fordham.edu/~gmakris/IntAndWeb/assignment1.html)
-* Ishtiaq Iqbal - [Assignment 1](https://iiqbal1.github.io/CISC-2350-R01/Midterms/week1.html)
+* Ishtiaq Iqbal - [Assignment 1](https://iiqbal1.github.io/CISC3300/week1.html)
 * Hannah Truelson- [Assignment 1](https://storm.cis.fordham.edu/~htruelson/Internetweb/HW1/)
 * Azhar Jillani - [Assignment 1](http://storm.cis.fordham.edu/~ajillani/Internet_Web/hw%231Azhar.html)
 * Kai Li Jin - [Assignment 1](http://storm.cis.fordham.edu/~kljin/Homework1.html)
