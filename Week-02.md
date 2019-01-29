@@ -42,7 +42,7 @@ No class - Happy MLK Day!
 * Sumaia Akhand - [Assignment 1](http://storm.cis.fordham.edu/~suakhand/week1/)
 * Ruslan Karimov - [Assignment 1](http://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/assignment1/)
 * Marc Bedoya - [Assignment 1](http://storm.cis.fordham.edu/~mbedoya/Assignment1/assignment1.html)
-* Muen Chen - [Assignment 1](http://storm.cis.fordham.edu/~muchen/)
+* Muen Chen - [Assignment 1](http://storm.cis.fordham.edu/~muchen/cisc-3300/week2/)
 * Stephanie Plaza - [Assignment 1](http://storm.cis.fordham.edu/~splaza2/jan17.html)
 * George Makris - [Assignment 1](http://storm.cis.fordham.edu/~gmakris/IntAndWeb/assignment1.html)
 * Ishtiaq Iqbal - [Assignment 1](https://iiqbal1.github.io/CISC3300/week1.html)
