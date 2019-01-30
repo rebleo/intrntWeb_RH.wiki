@@ -11,7 +11,7 @@ Student Class Websites
 * Ruslan
 * John
 * George
-* Judy
+* [Judy](https://storm.cis.fordham.edu/~jmei/WebProjects/)
 * [Stephanie](http://storm.cis.fordham.edu/~splaza2/homesite.html)
 * Ashley
 * Chris 
