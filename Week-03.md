@@ -34,4 +34,4 @@
 
 ###### Intro to CSS HW:
 * [Rebecca](http://storm.cis.fordham.edu/~rleopold/spring2019/week03/)
-* [Hannah] (https://storm.cis.fordham.edu/~htruelson/Internetweb/HW2/)
+* [Hannah](https://storm.cis.fordham.edu/~htruelson/Internetweb/HW2/)
