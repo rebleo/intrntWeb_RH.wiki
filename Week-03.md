@@ -54,4 +54,4 @@
 * [Sumaia](https://storm.cis.fordham.edu/~suakhand/week2/week01.html)
 * [Ishtiaq](https://iiqbal1.github.io/CISC3300//Week2/week2.html)
 * [Bridget](https://storm.cis.fordham.edu/~bwhite/directory.html)
-
+* [Kelly] (https://storm.cis.fordham.edu/~kljin/Homework1.html)
