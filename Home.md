@@ -18,4 +18,4 @@ Student Class Websites
 * [Hannah](http://storm.cis.fordham.edu/~htruelson/Internetweb)
 * Briana
 * Bridget
-* Md
+* [Md](https://storm.cis.fordham.edu/~mdzaman/)
