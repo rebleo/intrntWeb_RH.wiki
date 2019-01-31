@@ -32,8 +32,18 @@
 ***
 
 ##### Class 5 - Thursday January 31
+###### In Class:
 * Discuss Class Sites
-* CSS -
+* Designing for the Web - Typography
+* CSS 
+  * Review Box Model
+  * Intro Responsive Web Design?
+##### HW:
+* For Monday
+  1. Read [Understanding Comics](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud (at least chapters 2 + 6) + write a response in an html page at week 3 of your class site. Please use txt + image to illustrate your points.
+  2. Read about + add this line of html to the header for your site: [<meta name="viewport" content="width=device-width, initial-scale=1.0”>](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
+  3. Using the Google Fonts API - change one of the fonts on your class site. 
+  4. Change the favio icon on your class site. 
 
 
 ###### Intro to CSS HW:
