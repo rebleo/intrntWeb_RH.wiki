@@ -4,7 +4,7 @@ Student Class Websites
 * [Marc](http://storm.cis.fordham.edu/~mbedoya/homepage.html)
 * [Michael](http://storm.cis.fordham.edu/~mcasale7)
 * [Muen](http://storm.cis.fordham.edu/~muchen/)
-* [Kevin](http://storm.cis.fordham.edu/~kevinho/)
+* [Kevin](https://storm.cis.fordham.edu/~kevinho/#internetandwebprogramming)
 * [Ish](https://storm.cis.fordham.edu/~iiqbal/)
 * [Azhar](http://storm.cis.fordham.edu/~ajillani/Internet_Web/homepage.html)
 * [Kelly (Kai Li)](http://storm.cis.fordham.edu/~kljin/main.html)
