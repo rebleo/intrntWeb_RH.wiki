@@ -8,7 +8,7 @@ Student Class Websites
 * Ish
 * [Azhar](http://storm.cis.fordham.edu/~ajillani/Internet_Web/homepage.html)
 * [Kelly (Kai Li)](http://storm.cis.fordham.edu/~kljin/main.html)
-* Ruslan
+* Ruslan(https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/)
 * John
 * George
 * [Judy](https://storm.cis.fordham.edu/~jmei/WebProjects/)
