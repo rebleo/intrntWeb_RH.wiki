@@ -12,7 +12,7 @@ Student Class Websites
 * John
 * George
 * [Judy](https://storm.cis.fordham.edu/~jmei/WebProjects/)
-* [Stephanie](http://storm.cis.fordham.edu/~splaza2/homesite.html)
+* [Stephanie](http://storm.cis.fordham.edu/~splaza2/intsite.html)
 * Ashley
 * Chris 
 * [Hannah](http://storm.cis.fordham.edu/~htruelson/Internetweb)
