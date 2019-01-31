@@ -50,7 +50,7 @@ No class - Happy MLK Day!
 * Azhar Jillani - [Assignment 1](http://storm.cis.fordham.edu/~ajillani/Internet_Web/hw%231Azhar.html)
 * Kai Li Jin - [Assignment 1](http://storm.cis.fordham.edu/~kljin/Homework1.html)
 * Md Zaman - [Assignment 1](https://mzaman4.github.io/CISC3300/Week%201/longlive.html)
-
+* Briana Whelan - [Assignment 1] (https://brianawhelan.github.io/CISC3300/week01/week1.html)
 ###### Assignment:
 * For Monday:
   * Read: [Evolution of The Web](http://evolutionofweb.appspot.com/)
