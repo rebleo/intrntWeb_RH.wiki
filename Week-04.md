@@ -3,6 +3,7 @@
 * Responsive Web Design
 
 ##### Resources
+* Flex Layout Exercise: [Flexbox Froggy](https://flexboxfroggy.com/)
 * HTML:
   * [MDN article tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article)
   * [MDN section tag ](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section)
