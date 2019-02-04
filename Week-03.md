@@ -59,3 +59,4 @@
 * [Briana](https://brianawhelan.github.io/CISC3300/week02/week2.html)
 * [Ruslan](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/assignment1/)
 * [John](https://storm.cis.fordham.edu/~jlacy/webProg/Week_2/Web%20Programming%202nd%20Assignment.html)
+* [Mike](https://storm.cis.fordham.edu/~mcasale7/ComicArticleReview/)
