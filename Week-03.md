@@ -40,7 +40,7 @@
   * Intro Responsive Web Design?
 ##### HW:
 * For Monday
-  1. Read [Understanding Comics](https://elearning.shisu.edu.cn/pluginfile.php/68463/mod_resource/content/0/Understanding%20Comics.pdf) - Scott McCloud ([at least chapters 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf)) + write a response in an html page at week 3 of your class site. Please use txt + image to illustrate your points. Post a link to the URL [here](https://github.com/rebleo/intrntWeb_LC/wiki/Week-04#hw3-undrstng-comics-response)
+  1. Read [Understanding Comics](https://elearning.shisu.edu.cn/pluginfile.php/68463/mod_resource/content/0/Understanding%20Comics.pdf) - Scott McCloud ([at least chapters 2 + 6](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf)) + write a response in an html page at week 3 of your class site. Please use txt + image to illustrate your points. Post a link to the URL [here](https://github.com/rebleo/intrntWeb_RH/wiki/Week-04#hw3-undrstng-comics-response)
   2. Read about + add this line of html to the header for your site: [<meta name="viewport" content="width=device-width, initial-scale=1.0”>](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
   3. Using the Google Fonts API - change one of the fonts on your class site. 
   4. Change the favio icon on your class site. 
