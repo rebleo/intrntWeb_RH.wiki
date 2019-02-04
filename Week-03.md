@@ -52,7 +52,7 @@
 * [Md](https://mzaman4.github.io/CISC3300/Week2/longlive2.html)
 * [Kevin](https://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/assignment2/)
 * [Sumaia](https://storm.cis.fordham.edu/~suakhand/week2/week01.html)
-* [Ishtiaq](https://iiqbal1.github.io/CISC3300//week3/hw3.html)
+* [Ishtiaq](https://iiqbal1.github.io/CISC3300//Week2/week2.html)
 * [Bridget](https://storm.cis.fordham.edu/~bwhite/directory.html)
 * [Kelly](https://storm.cis.fordham.edu/~kljin/week1.html)
 * [Stephanie](https://storm.cis.fordham.edu/~splaza2/jan17.html)
