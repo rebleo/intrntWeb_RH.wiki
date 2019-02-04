@@ -56,7 +56,7 @@
 * [Bridget](https://storm.cis.fordham.edu/~bwhite/directory.html)
 * [Kelly](https://storm.cis.fordham.edu/~kljin/week1.html)
 * [Stephanie](https://storm.cis.fordham.edu/~splaza2/jan17.html)
-* [Briana](https://brianawhelan.github.io/CISC3300/week02/week2.html)
+* [Briana](https://brianawhelan.github.io/CISC3300/week03/index.html)
 * [Ruslan](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/assignment1/)
 * [John](https://storm.cis.fordham.edu/~jlacy/webProg/Week_2/Web%20Programming%202nd%20Assignment.html)
 * [Mike](https://storm.cis.fordham.edu/~mcasale7/ComicArticleReview/)
