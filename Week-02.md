@@ -51,7 +51,7 @@ No class - Happy MLK Day!
 * Kai Li Jin - [Assignment 1](http://storm.cis.fordham.edu/~kljin/Homework1.html)
 * Md Zaman - [Assignment 1](https://mzaman4.github.io/CISC3300/Week%201/longlive.html)
 * Briana Whelan - [Assignment 1](https://brianawhelan.github.io/CISC3300/week01/week1.html)
-* John Lacy - [Assignment 1] (https://storm.cis.fordham.edu/~jlacy/webProg/Week_1/Web%20Programming%201st%20Assignment.html)
+* John Lacy - [Assignment 1](https://storm.cis.fordham.edu/~jlacy/webProg/Week_1/Web%20Programming%201st%20Assignment.html)
 ###### Assignment:
 * For Monday:
   * Read: [Evolution of The Web](http://evolutionofweb.appspot.com/)
