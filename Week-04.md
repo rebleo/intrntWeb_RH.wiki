@@ -1,4 +1,5 @@
 ##### Class 6 - Monday February 4
+* Discuss HW #3 - Understanding Comics
 * Flex Layout
 * Responsive Web Design
 
@@ -50,3 +51,4 @@
 ***
 
 ##### Class 7 - Thursday February 7
+* Discuss HW #3
