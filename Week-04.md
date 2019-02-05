@@ -47,8 +47,11 @@
   * [Canva - Font Pairing Tool](https://www.canva.com/font-combinations)
   * [Type.io](http://typ.io/)
 
-
 ***
 
 ##### Class 7 - Thursday February 7
 * Discuss HW #3
+
+##### HW:
+* Be sure to complete the Flex Box exercise - [Flexible Froggy](https://flexboxfroggy.com/)
+* Responsive Images - Create a new webpage for week 4 - go through this [MDN Exercise](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) + create a responsive page according to the tutorial.
