@@ -52,8 +52,11 @@
 ***
 
 ##### Class 7 - Thursday February 7
-* Discuss HW #3
+* Look at HW - Understanding Comics
+* Box Sizing + Grid Layout
+* Intro CSS Animation
 
 ##### HW:
 * Be sure to complete the Flex Box exercise - [Flexible Froggy](https://flexboxfroggy.com/)
 * Responsive Images - Create a new Storm webpage for week 4 - go through this [MDN Exercise](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) + create a responsive page according to the tutorial.
+* Add a Flex box to your class site main page. If you can't think of an alternative make a nav bar inspired by the one we looked at in class this week. 
