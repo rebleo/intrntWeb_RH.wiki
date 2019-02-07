@@ -4,7 +4,6 @@
 * Responsive Web Design
 
 ##### Resources
-* Flex Layout Exercise: [Flexbox Froggy](https://flexboxfroggy.com/)
 * HTML:
   * [MDN article tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article)
   * [MDN section tag ](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section)
@@ -12,6 +11,8 @@
   * [MDN footer tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer)
   * [MDN navigation tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav)
 * CSS:
+  * [MDN box-sizing](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing)
+  * [Text Overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/text-overflow)
   * [MDN CSS Positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/position)
   * [Responsive Meta Tag](https://css-tricks.com/snippets/html/responsive-meta-tag/)
   * [Viewport Meta Tag](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
@@ -31,6 +32,7 @@
   * [Responsive Meta Tag](https://css-tricks.com/snippets/html/responsive-meta-tag/)
   * [Viewport Meta Tag](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
   * [Mobile First](https://responsivedesign.is/strategy/page-layout/mobile-first/)
+  * [MDN Grid Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/Relationship_of_Grid_Layout)
 
 ##### Inspiration:
 * Good website design!
