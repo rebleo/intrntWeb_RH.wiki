@@ -60,4 +60,4 @@
 * [Ruslan](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/assignment1/)
 * [John](https://storm.cis.fordham.edu/~jlacy/webProg/Week_2/Web%20Programming%202nd%20Assignment.html)
 * [Mike](https://storm.cis.fordham.edu/~mcasale7/ComicArticleReview/)
-* [Ash](https://storm.cis.fordham.edu/~arivas/)
+* [Ash](https://storm.cis.fordham.edu/~arivas/week03/)
