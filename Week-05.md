@@ -1,6 +1,6 @@
 ##### Class 8 - Monday February 11
-*
-*
+* Transitions + Animation in CSS
+* Misc CSS
 
 ##### Resources:
 * [CSS: Centering Things](https://www.w3.org/Style/Examples/007/center.en.html#block)
