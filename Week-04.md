@@ -4,6 +4,8 @@
 * Responsive Web Design
 
 ##### Resources
+* Unix:
+  * [Change File Permissions](https://kb.iu.edu/d/abdb)
 * HTML:
   * [MDN article tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article)
   * [MDN section tag ](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section)
