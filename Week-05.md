@@ -1,5 +1,4 @@
 ##### Class 8 - Monday February 11
-* Look at HW
 * Image formats for the Web
 * Transitions + Animation in CSS
 
