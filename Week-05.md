@@ -3,6 +3,7 @@
 * Transitions + Animation in CSS
 
 ##### Resources:
+* [Web Dev Books](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
 * CSS Grids: 
   * [MDN Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/grid)
   * [MDN Grid Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
