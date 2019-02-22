@@ -1,6 +1,8 @@
 ##### No Class - Monday February 18
 
 ***
+##### Resources
+* [Intro JS Notes](https://github.com/rebleo/intrntWeb_RH/blob/master/week06/week06.pdf)
 
 ##### Class 11 - Thursday February 21
 * Discuss Animation Assignments
