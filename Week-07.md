@@ -23,6 +23,8 @@
 * [Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events)
 * [Query Selector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
 * [querySelectorAll](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorall)
+* [addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
+* [removeEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener)
 * [classList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
 * [For ... in](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
 ***
