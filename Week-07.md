@@ -1,4 +1,8 @@
 ##### Class 12 - Monday February 25
+* JS - More on var, let, const
+* Data types + eqaulity
+* JS Objects
+* JS Events
 
 #### Resources:
 * [Defer](https://caniuse.com/#search=defer)
@@ -19,7 +23,11 @@
 * [Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events)
 * [Query Selector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
 * [classList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
+* [For ... in](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
 ***
 
 ##### Class 13 - Thursday February 28
 * Midterm Concept, Sitemaps + Wireframes Due
+
+##### Midterm Concepts
+* 
