@@ -22,6 +22,7 @@
 * [Truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) + [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)
 * [Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events)
 * [Query Selector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
+* [querySelectorAll](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorall)
 * [classList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
 * [For ... in](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
 ***
