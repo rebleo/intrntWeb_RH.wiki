@@ -1,6 +1,7 @@
 ##### Class 16 - Monday March 11
 * Midterm Presentations
-    * Stephanie
+  * Stephanie
+  * MD
 
 
 ***
