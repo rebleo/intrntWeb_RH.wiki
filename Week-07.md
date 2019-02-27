@@ -32,6 +32,7 @@
 ##### Class 13 - Thursday February 28
 * Midterm Concept, Sitemaps + Wireframes Due
 * [Kelly Jin](https://storm.cis.fordham.edu/~kljin/week6.html)
+* [Ruslan Karimov](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/assignment5/)
 
 ##### Midterm Concepts
 * 
