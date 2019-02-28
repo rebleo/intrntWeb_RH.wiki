@@ -42,6 +42,7 @@
 * [Stephanie Plaza](https://storm.cis.fordham.edu/~splaza2/cisc3300/week6)
 * [Sumaia Akhand](https://storm.cis.fordham.edu/~suakhand/week6/)
 * [Ishtiaq Iqbal](https://iiqbal1.github.io/CISC3300//Week6/Proposal.html)
+* [Md Zaman](https://mzaman4.github.io/CISC3300/Week6/midtermwireframe.html)
 
 
 ##### Midterm Concepts
