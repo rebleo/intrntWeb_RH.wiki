@@ -39,6 +39,7 @@
 * [Mike Casale](https://storm.cis.fordham.edu/~mcasale7/MidtermProject/)
 * [George Makris](https://storm.cis.fordham.edu/~gmakris/IntAndWeb/Week6/)
 * [Hannah Truelson](https://storm.cis.fordham.edu/~htruelson/Internetweb/Midterm/proposal/)
+* [Stephanie Plaza](https://storm.cis.fordham.edu/~splaza2/cisc3300/week6)
 
 ##### Midterm Concepts
 * 
