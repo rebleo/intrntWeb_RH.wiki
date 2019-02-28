@@ -15,6 +15,6 @@ Student Class Websites
 * [Stephanie](http://storm.cis.fordham.edu/~splaza2/cisc3300/intsite.html)
 * [Ash](https://storm.cis.fordham.edu/~arivas/)
 * [Hannah](http://storm.cis.fordham.edu/~htruelson/Internetweb)
-* [Briana](http://storm.cis.fordham.edu/~bwhelan/internetweb/)
+* [Briana](https://storm.cis.fordham.edu/~bwhelan/webprogramming/work_html/internetweb/)
 * [Bridget](https://storm.cis.fordham.edu/~bwhite/)
 * [Md](https://storm.cis.fordham.edu/~mdzaman/)
