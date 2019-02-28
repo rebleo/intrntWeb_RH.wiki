@@ -35,6 +35,7 @@
 * [Ruslan Karimov](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/assignment5/)
 * [Kevin Ho](https://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/assignment6/)
 * [Marc Bedoya](https://storm.cis.fordham.edu/~mbedoya/MidtermIdea/midterm.html)
+* [John Lacy](https://storm.cis.fordham.edu/~jlacy/webProg/Week_6/WebProgramming6thAssignment.html)
 
 ##### Midterm Concepts
 * 
