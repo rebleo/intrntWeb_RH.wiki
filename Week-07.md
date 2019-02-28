@@ -37,6 +37,7 @@
 * [Marc Bedoya](https://storm.cis.fordham.edu/~mbedoya/MidtermIdea/midterm.html)
 * [John Lacy](https://storm.cis.fordham.edu/~jlacy/webProg/Week_6/WebProgramming6thAssignment.html)
 * [Mike Casale](https://storm.cis.fordham.edu/~mcasale7/MidtermProject/)
+* [George Makris](https://storm.cis.fordham.edu/~gmakris/Week6/)
 
 ##### Midterm Concepts
 * 
