@@ -1,6 +1,6 @@
 ##### Class 16 - Monday March 11
 * 8 Minute Midterm Presentations
-  * Stephanie
+  * Stephanie - MyGreatPresentation Link + MyGreatProject Link
   * MD
 
 
