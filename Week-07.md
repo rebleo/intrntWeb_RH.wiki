@@ -45,6 +45,3 @@
 * [Md Zaman](https://mzaman4.github.io/CISC3300/Week6/midtermwireframe.html)
 * [Muen Chen](https://storm.cis.fordham.edu/~muchen/cisc-3300/week6/)
 * [Judy Mei](https://storm.cis.fordham.edu/~jmei/WebProjects/Midterm/)
-
-##### Midterm Concepts
-* 
