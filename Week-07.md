@@ -45,3 +45,4 @@
 * [Md Zaman](https://mzaman4.github.io/CISC3300/Week6/midtermwireframe.html)
 * [Muen Chen](https://storm.cis.fordham.edu/~muchen/cisc-3300/week6/)
 * [Judy Mei](https://storm.cis.fordham.edu/~jmei/WebProjects/Midterm/)
+* [Azhar Jillani](https://storm.cis.fordham.edu/~ajillani/Internet_Web/hw6.html)
