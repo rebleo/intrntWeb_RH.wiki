@@ -1,5 +1,8 @@
-##### Class 14 - Monday March 4
+##### Monday March 4
 ❄️❄️❄️ Snow Day ❄️❄️❄️
+
+
+##### Class 14 - Thursday March 7
 Midterm User Testing
 * Group 1 - 5:35 - 6:05
   * Kevin
@@ -8,15 +11,14 @@ Midterm User Testing
   * John
 * Group 2 - 6:10 - 6:40
   * Judy
-  * Stephanie
   * Azhar
   * Briana
   * Hannah
 ***
-
-##### Class 15 - Thursday March 7
+##### Class 15 - Monday March 11
 Midterm User Testing
 * Group 1 - 5:35 - 6:05
+  * Stephanie
   * Michael
   * MD
   * Ash
