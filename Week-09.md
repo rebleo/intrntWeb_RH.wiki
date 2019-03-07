@@ -1,20 +1,22 @@
 ##### Class 16 - Thursday March 14
 * 8 Minute Midterm Presentations
-  * Stephanie - MyGreatPresentation Link + MyGreatProject Link
-  * MD
-  * Kevin
-  * Ruslan
+  * Kevin - MyGreatPresentation Link + MyGreatProject Link
   * Sumaia
   * John
   * Judy
   * Azhar
   * Briana
   * Hannah
+  * Kelly
+  * Bridget
+* The Following people will either present Thursday or the Monday after the break. If you know you want to present on the 14th - email me. 
   * Michael
   * Ash
   * Ish
-  * Bridget
   * Muen
   * George
   * Marc
-  * Kelly
+  * Stephanie 
+  * Ruslan
+  * MD
+##### Class 17 - Monday March 25
