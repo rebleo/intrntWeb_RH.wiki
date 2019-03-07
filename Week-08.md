@@ -2,7 +2,7 @@
 ❄️❄️❄️ Snow Day ❄️❄️❄️
 
 ##### Class 14 - Thursday March 7
-Midterm User Testing
+Midterm User Testing - Can 2 people who are supposed to user test on monday volunteer to go tonight? - email me. thx.
 * Group 1 - 5:35 - 6:05
   * Kevin
   * Sumaia
