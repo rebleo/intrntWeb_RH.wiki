@@ -8,12 +8,13 @@ Midterm User Testing - Can 2 people who are supposed to user test on monday volu
   * Sumaia
   * John
   * Kelly
-  * Bridget
+
 * Group 2 - 6:10 - 6:40
   * Judy
   * Azhar
   * Briana
   * Hannah
+  * Bridget
 ***
 ##### Class 15 - Monday March 11
 Midterm User Testing
