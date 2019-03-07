@@ -1,12 +1,10 @@
 ##### Monday March 4
 ❄️❄️❄️ Snow Day ❄️❄️❄️
 
-
 ##### Class 14 - Thursday March 7
 Midterm User Testing
 * Group 1 - 5:35 - 6:05
   * Kevin
-  * Ruslan
   * Sumaia
   * John
 * Group 2 - 6:10 - 6:40
@@ -23,6 +21,7 @@ Midterm User Testing
   * MD
   * Ash
   * Ish
+  * Ruslan
 
 * Group 2 - 6:10 - 6:40
   * Bridget
