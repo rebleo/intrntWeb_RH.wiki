@@ -7,6 +7,8 @@ Midterm User Testing - Can 2 people who are supposed to user test on monday volu
   * Kevin
   * Sumaia
   * John
+  * Kelly
+  * Bridget
 * Group 2 - 6:10 - 6:40
   * Judy
   * Azhar
@@ -21,11 +23,10 @@ Midterm User Testing
   * MD
   * Ash
   * Ish
-  * Ruslan
+
 
 * Group 2 - 6:10 - 6:40
-  * Bridget
   * Muen
   * George
   * Marc
-  * Kelly
+  * Ruslan
