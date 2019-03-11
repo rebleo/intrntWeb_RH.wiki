@@ -1,5 +1,6 @@
-##### Class 16 - Thursday March 14
+##### Midterm Projects
 Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of your presentation. Test your link in a browser you are not logged into! And a link to your finished midterm site by Fri March 15 at 11:59pm.
+##### Class 16 - Thursday March 14
 * 8 Minute Midterm Presentations + Projects
   * Kevin - [link to presentation]() : [link to midterm site]()
   * Sumaia
