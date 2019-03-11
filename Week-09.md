@@ -4,7 +4,6 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
 * 8 Minute Midterm Presentations + Projects
   * Kevin - [link to presentation]() : [link to midterm site]()
   * Sumaia
-  * John
   * Judy
   * Azhar
   * Briana
@@ -19,6 +18,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
   * Ish
   * Muen
   * Marc
+  * John
   * Stephanie 
   * Ruslan
   * MD
