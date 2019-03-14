@@ -3,7 +3,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
 ##### Class 16 - Thursday March 14
 * 8 Minute Midterm Presentations + Projects
   * Kevin - [link to presentation]() : [Site](https://hailtokale.herokuapp.com/#/)
-  * Sumaia
+  * Sumaia - [Presentation](https://docs.google.com/presentation/d/17bpYOJwwjdgdbAKB9oqX_uGovjn7Y_8h1oX0l7qQePk/edit#slide=id.g52a505ebef_0_144) : [Website](https://storm.cis.fordham.edu/~suakhand/MIDterm/)
   * Judy
   * Azhar - [[Link to Presentation]](https://onedrive.live.com/edit.aspx?resid=C56B22F8E8895114!3788&ithint=file%2cpptx&authkey=!AMBIfFigIvB1djk):[Link to site]()
   * Briana
