@@ -8,7 +8,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
   * Azhar
   * Briana
   * Hannah
-  * Kelly
+  * Kelly - [link to presentation](https://drive.google.com/file/d/1LSZI4fDPqGm1NelKb0C7QxF1LQRYTRSU/view?usp=sharing) : [link to midterm site](https://storm.cis.fordham.edu/~kljin/homepage.html)
   * Bridget
   * George
 ##### Class 17 - Monday March 25
