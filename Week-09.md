@@ -2,7 +2,7 @@
 Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of your presentation. Test your link in a browser you are not logged into! And a link to your finished midterm site by Saturday March 16 at 11:59pm.
 ##### Class 16 - Thursday March 14
 * 8 Minute Midterm Presentations + Projects
-  * Kevin - [link to presentation]() : [https://hailtokale.herokuapp.com/#/]()
+  * Kevin - [link to presentation]() : [Site](https://hailtokale.herokuapp.com/#/)
   * Sumaia
   * Judy
   * Azhar
