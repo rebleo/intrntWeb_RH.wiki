@@ -2,7 +2,7 @@
 Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of your presentation. Test your link in a browser you are not logged into! And a link to your finished midterm site by Saturday March 16 at 11:59pm.
 ##### Class 16 - Thursday March 14
 * 8 Minute Midterm Presentations + Projects
-  * Kevin - [link to presentation]() : [Site](https://hailtokale.herokuapp.com/#/)
+  * Kevin - [Presentation](https://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/midterm/Midterm_Presentation.pptx) : [Website](https://hailtokale.herokuapp.com/#/)
   * Sumaia - [Presentation](https://docs.google.com/presentation/d/17bpYOJwwjdgdbAKB9oqX_uGovjn7Y_8h1oX0l7qQePk/edit#slide=id.g52a505ebef_0_144) : [Website](https://storm.cis.fordham.edu/~suakhand/MIDterm/)
   * Judy - [Link to Presentation](https://docs.google.com/presentation/d/e/2PACX-1vSUz-HHOrls3VYn75Epl53YSbPqE_o5GlL1PofR5bjQyXCXwA5NeWlNjcRRXuBkzYp_pQ_O5bAS8jMA/pub?start=false&loop=false&delayms=60000) or [link2](https://storm.cis.fordham.edu/~jmei/) : [Site](https://storm.cis.fordham.edu/~jmei/WebProjects/Draft1/)
   * Azhar - [Link to Presentation](https://onedrive.live.com/edit.aspx?resid=C56B22F8E8895114!3788&ithint=file%2cpptx&authkey=!AMBIfFigIvB1djk):[Link to Site](https://storm.cis.fordham.edu/~ajillani/Internet_Web/midterm_project/homepage.html)
