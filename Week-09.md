@@ -9,7 +9,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
   * Briana
   * Hannah - [Presentation](https://docs.google.com/presentation/d/1uXoqcaPIfvWyNrzrUrKy-ygk_TPPDZpMV1BDf-yCsbg/edit?usp=sharing) | [Project](https://storm.cis.fordham.edu/~htruelson/Internetweb/Midterm/project/)
   * Kelly - [link to presentation](https://drive.google.com/file/d/1LSZI4fDPqGm1NelKb0C7QxF1LQRYTRSU/view?usp=sharing) : [link to midterm site](https://storm.cis.fordham.edu/~kljin/homepage.html)
-  * Bridget - [Presentation] (https://docs.google.com/presentation/d/1it4dEXbBPzvtija4BFSAibhW0IdG_SU-uoBichiKhjE/edit?usp=sharing)
+  * Bridget - [Presentation](https://docs.google.com/presentation/d/1it4dEXbBPzvtija4BFSAibhW0IdG_SU-uoBichiKhjE/edit?usp=sharing)
   * George
 ##### Class 17 - Monday March 25
 * 8 Minute Midterm Presentations + Projects
