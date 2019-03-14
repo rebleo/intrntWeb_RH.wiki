@@ -7,7 +7,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
   * Judy - [Link to Presentation](https://docs.google.com/presentation/d/e/2PACX-1vSUz-HHOrls3VYn75Epl53YSbPqE_o5GlL1PofR5bjQyXCXwA5NeWlNjcRRXuBkzYp_pQ_O5bAS8jMA/pub?start=false&loop=false&delayms=60000) or [link2](https://storm.cis.fordham.edu/~jmei/) : [Site](https://storm.cis.fordham.edu/~jmei/WebProjects/Draft1/)
   * Azhar - [Link to Presentation](https://onedrive.live.com/edit.aspx?resid=C56B22F8E8895114!3788&ithint=file%2cpptx&authkey=!AMBIfFigIvB1djk):[Link to Site](https://storm.cis.fordham.edu/~ajillani/Internet_Web/midterm_project/homepage.html)
   * Briana
-  * Hannah - [Presentation](https://docs.google.com/presentation/d/1uXoqcaPIfvWyNrzrUrKy-ygk_TPPDZpMV1BDf-yCsbg/edit?usp=sharing)
+  * Hannah - [Presentation](https://docs.google.com/presentation/d/1uXoqcaPIfvWyNrzrUrKy-ygk_TPPDZpMV1BDf-yCsbg/edit?usp=sharing) | [Project](https://storm.cis.fordham.edu/~htruelson/Internetweb/Midterm/project/)
   * Kelly - [link to presentation](https://drive.google.com/file/d/1LSZI4fDPqGm1NelKb0C7QxF1LQRYTRSU/view?usp=sharing) : [link to midterm site](https://storm.cis.fordham.edu/~kljin/homepage.html)
   * Bridget
   * George
