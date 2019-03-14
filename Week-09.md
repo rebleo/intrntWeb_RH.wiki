@@ -5,8 +5,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
   * Kevin - [link to presentation]() : [Site](https://hailtokale.herokuapp.com/#/)
   * Sumaia
   * Judy
-  * Azhar-[Link to presentation]
-(https://onedrive.live.com/edit.aspx?resid=C56B22F8E8895114!3788&ithint=file%2cpptx&authkey=!AMBIfFigIvB1djk) :[Link to site]()
+  * Azhar - [[Link to Presentation]](https://onedrive.live.com/edit.aspx?resid=C56B22F8E8895114!3788&ithint=file%2cpptx&authkey=!AMBIfFigIvB1djk):[Link to site]()
   * Briana
   * Hannah
   * Kelly - [link to presentation](https://drive.google.com/file/d/1LSZI4fDPqGm1NelKb0C7QxF1LQRYTRSU/view?usp=sharing) : [link to midterm site](https://storm.cis.fordham.edu/~kljin/homepage.html)
