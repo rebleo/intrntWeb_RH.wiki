@@ -1,6 +1,6 @@
 Student Class Websites
 * Professor Leopold - [Rebecca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
-* [Sumaia](https://storm.cis.fordham.edu/~suakhand/Home/)
+* [Sumaia](https://storm.cis.fordham.edu/~suakhand/HOME/)
 * [Marc](http://storm.cis.fordham.edu/~mbedoya/homepage.html)
 * [Michael](http://storm.cis.fordham.edu/~mcasale7)
 * [Muen](http://storm.cis.fordham.edu/~muchen/cisc-3300)
