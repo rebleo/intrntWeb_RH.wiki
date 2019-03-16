@@ -15,7 +15,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
 * 8 Minute Midterm Presentations + Projects
   * Michael
   * Ash
-  * Ish- [presentation]() :(https://iiqbal1.github.io/CISC3300/Midterm/home.html)
+  * Ish - [presentation]() :(https://iiqbal1.github.io/CISC3300/Midterm/home.html)
   * Muen
   * Marc
   * John -  [link to presentation]() : [link to midterm site](https://storm.cis.fordham.edu/~jlacy/webProg/Midterm/Midtermtest.html)
