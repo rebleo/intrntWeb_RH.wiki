@@ -16,7 +16,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
   * Michael
   * Ash
   * Ish - [Site](https://iiqbal1.github.io/CISC3300/Midterm/home.html)
-  * Muen
+  * Muen - [Site](https://storm.cis.fordham.edu/~muchen/birding-blog-3.0)
   * Marc
   * John -  [link to presentation]() : [link to midterm site](https://storm.cis.fordham.edu/~jlacy/webProg/Midterm/Midtermtest.html)
   * Stephanie - [link to midterm site](https://splaza2.github.io/homenbhd.html)
