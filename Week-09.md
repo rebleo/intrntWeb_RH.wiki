@@ -14,7 +14,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
 ##### Class 17 - Monday March 25
 * 8 Minute Midterm Presentations + Projects
   * Michael - [Site](https://storm.cis.fordham.edu/~mcasale7/MidtermProject/ActualWebsite/)
-  * Ash
+  * Ash - [Site] (https://storm.cis.fordham.edu/~arivas/midterm2/)
   * Ish - [Site](https://storm.cis.fordham.edu/~iiqbal/home.html)
   * Muen - [Site](https://storm.cis.fordham.edu/~muchen/birding-blog-3.0)
   * Marc - [Site](https://storm.cis.fordham.edu/~mbedoya/MidtermPage/theusual.html)
