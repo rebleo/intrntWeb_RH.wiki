@@ -17,7 +17,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
   * Ash - [Site](https://storm.cis.fordham.edu/~arivas/midterm2/)
   * Ish - [Site](https://storm.cis.fordham.edu/~iiqbal/home.html)
   * Muen - [Site](https://storm.cis.fordham.edu/~muchen/birding-blog-3.0)
-  * Marc - [Site](https://storm.cis.fordham.edu/~mbedoya/MidtermPage/theusual.html)
+  * Marc - [Presentation](https://docs.google.com/presentation/d/1vO6j5exlQ1SsIXvQj6pXojEVAEdwN8BcW1VWj_9fc1Y/edit?usp=sharing) : [Site](https://storm.cis.fordham.edu/~mbedoya/MidtermPage/theusual.html)
   * John -  [link to presentation]() : [link to midterm site](https://storm.cis.fordham.edu/~jlacy/webProg/Midterm/Midtermtest.html)
   * Stephanie - [link to midterm site](https://splaza2.github.io/homenbhd.html)
   * Ruslan -[Site](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/midterm/)
