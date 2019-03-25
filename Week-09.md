@@ -14,7 +14,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
 ##### Class 17 - Monday March 25
 * 8 Minute Midterm Presentations + Projects
   * Michael - [Presentation](https://docs.google.com/presentation/d/1Pi_gPVXBxN-TxZST5AVNrRu3qDQ9urwzclwEKN2F7E4/edit#slide=id.g50c5304bb4_0_174) |[Site](https://storm.cis.fordham.edu/~mcasale7/MidtermProject/ActualWebsite/)
-  * Ash - [Site](https://storm.cis.fordham.edu/~arivas/midterm2/)
+  * Ash - [Site](https://storm.cis.fordham.edu/~arivas/midterm2/)(https://docs.google.com/presentation/d/1p4lEWULxMxrE-UdIobZz9_Qj_DngvemFcPT2jj9IwhE/edit?usp=sharing)
   * Ish - [Presentation](https://docs.google.com/presentation/d/1My2EI1NyoyHw_LUB9NM2ob9A0kfpDkyth6pV0Q8nmOE/edit?usp=sharing) |[Site](https://storm.cis.fordham.edu/~iiqbal/home.html)
   * Muen - [Slides](https://drive.google.com/file/d/17zRzYskWTzsgMO3JikE-zmG-QzoSHtU1/view?usp=sharing) | [Site](https://storm.cis.fordham.edu/~muchen/birding-blog-3.0)
   * Marc - [Presentation](https://docs.google.com/presentation/d/1vO6j5exlQ1SsIXvQj6pXojEVAEdwN8BcW1VWj_9fc1Y/edit?usp=sharing) : [Site](https://storm.cis.fordham.edu/~mbedoya/MidtermPage/theusual.html)
