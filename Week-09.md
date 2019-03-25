@@ -20,5 +20,5 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
   * Marc - [Presentation](https://docs.google.com/presentation/d/1vO6j5exlQ1SsIXvQj6pXojEVAEdwN8BcW1VWj_9fc1Y/edit?usp=sharing) : [Site](https://storm.cis.fordham.edu/~mbedoya/MidtermPage/theusual.html)
   * John -  [link to presentation]() : [link to midterm site](https://storm.cis.fordham.edu/~jlacy/webProg/Midterm/Midtermtest.html)
   * Stephanie - [link to presentation](https://docs.google.com/presentation/d/1j7nSSCGsWXBG-uNPHu6eC8vNDmJq-HtjznUKTYSkGPs/edit?usp=sharing) [link to midterm site](https://splaza2.github.io/homenbhd.html)
-  * Ruslan -[Presentation] (https://docs.google.com/presentation/d/1AxRWOXnEo1mBqkvdRqP2tJiDdz9SBzAQVyjfUncYs5o/edit?usp=sharing)[Site](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/midterm/)
+  * Ruslan -[Presentation](https://docs.google.com/presentation/d/1AxRWOXnEo1mBqkvdRqP2tJiDdz9SBzAQVyjfUncYs5o/edit?usp=sharing)[Site](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/midterm/)
   * MD - [Site](https://storm.cis.fordham.edu/~mdzaman/home.html)
