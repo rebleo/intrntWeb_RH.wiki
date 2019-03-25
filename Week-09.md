@@ -18,7 +18,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 3pm the day of 
   * Ish - [Presentation](https://docs.google.com/presentation/d/1My2EI1NyoyHw_LUB9NM2ob9A0kfpDkyth6pV0Q8nmOE/edit?usp=sharing) |[Site](https://storm.cis.fordham.edu/~iiqbal/home.html)
   * Muen - [Slides](https://drive.google.com/file/d/17zRzYskWTzsgMO3JikE-zmG-QzoSHtU1/view?usp=sharing) | [Site](https://storm.cis.fordham.edu/~muchen/birding-blog-3.0)
   * Marc - [Presentation](https://docs.google.com/presentation/d/1vO6j5exlQ1SsIXvQj6pXojEVAEdwN8BcW1VWj_9fc1Y/edit?usp=sharing) : [Site](https://storm.cis.fordham.edu/~mbedoya/MidtermPage/theusual.html)
-  * John -  [link to presentation]() : [link to midterm site](https://storm.cis.fordham.edu/~jlacy/webProg/Midterm/Midtermtest.html)
+  * John -  [Presentation](https://docs.google.com/presentation/d/1Zk3EvvIn2OJ9SMGkaN_TjH-SwFG-Awbscd8OrxRJO8c/edit?usp=sharing) : [link to midterm site](https://storm.cis.fordham.edu/~jlacy/webProg/Midterm/Midtermtest.html)
   * Stephanie - [link to presentation](https://docs.google.com/presentation/d/1j7nSSCGsWXBG-uNPHu6eC8vNDmJq-HtjznUKTYSkGPs/edit?usp=sharing) [link to midterm site](https://splaza2.github.io/homenbhd.html)
   * Ruslan -[Presentation](https://docs.google.com/presentation/d/1AxRWOXnEo1mBqkvdRqP2tJiDdz9SBzAQVyjfUncYs5o/edit?usp=sharing) [Site](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/midterm/)
   * MD - [Presentation](https://docs.google.com/presentation/d/1EUrdmK7i1qzgRhS5MI4_zIGj4yPFXXHbmRZKiBTP3lE/edit?usp=sharing) [Site](https://storm.cis.fordham.edu/~mdzaman/home.html)
