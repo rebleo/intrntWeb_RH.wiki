@@ -9,9 +9,9 @@
 * Using Node + Express to Prototype a (local) Server
 
 ##### Resources:
-* Intro to [Node](https://nodejs.org/en/)
-* Intro to [NPM](https://www.npmjs.com/)
-* Intro to [Express](https://expressjs.com)
+* [Node](https://nodejs.org/en/)
+* [NPM](https://www.npmjs.com/)
+* [Express](https://expressjs.com)
 
 ##### HW:
 1. Get Node up + running on your machine. 
