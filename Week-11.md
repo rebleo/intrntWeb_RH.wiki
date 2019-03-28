@@ -1,6 +1,10 @@
 ##### Class 20 - Monday April 1
+* Review Events + Callbacks
+* Express Static + Dynamic Files
+* HTTP Post + Get
 
-
+##### Resources:
+* [HTML Input Types](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#Form_%3Cinput%3E_types)
 
 ***
 
