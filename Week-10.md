@@ -5,7 +5,10 @@
 ***
 
 ##### Class 19 - Thursday March 28
-* Intro to the Backend + Writing yr own API 
+* Intro to the Server Side
+* Using Node + Express to Prototype a (local) Server
+
+##### Resources:
 * Intro to [Node](https://nodejs.org/en/)
 * Intro to [NPM](https://www.npmjs.com/)
 * Intro to [Express](https://expressjs.com)
