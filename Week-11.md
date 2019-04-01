@@ -1,4 +1,5 @@
 ##### Class 20 - Monday April 1
+* How did setting up node through example code go?
 * Review Events + Callbacks
 * Express Static + Dynamic Files
 * HTML Forms
