@@ -3,7 +3,7 @@
 * Express Static + Dynamic Files
 * HTML Forms
 * HTTP [GET](https://github.com/mdn/learning-area/blob/master/html/forms/sending-form-data/get-method.html) + [POST](https://github.com/mdn/learning-area/blob/master/html/forms/sending-form-data/post-method.html) Method
-* Express Templates
+
 
 ##### Resources:
 * [HTML Input Types](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#Form_%3Cinput%3E_types)
@@ -19,5 +19,6 @@
 ***
 
 ##### Class 21 - Thursday April 4
+* Express Templates
 * JavaScript Object Notation
 
