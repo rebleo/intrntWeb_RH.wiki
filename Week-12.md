@@ -12,6 +12,7 @@ In pairs, brainstorm an idea for a simple web app that takes in user input, comm
 * [XML HTTP Requests](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest)
 * Embedded JavaScript Templates - [ejs](https://ejs.co/)
 * [Express](https://expressjs.com/)
+* [MDN Node + Express Tutorial](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/Introduction)
 * APIs
   * [Open Weather](https://openweathermap.org/)
   * [Wordnik](https://developer.wordnik.com/)
