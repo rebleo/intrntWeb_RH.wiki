@@ -8,6 +8,7 @@ In pairs, brainstorm an idea for a simple web app that takes in user input, comm
 ##### Resources
 * [HTML Forms - Eloquent JS](https://eloquentjavascript.net/18_http.html)
 * [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
+* [XML HTTP Requests](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest)
 * Embedded JavaScript Templates - [ejs](https://ejs.co/)
 * [Express](https://expressjs.com/)
 * APIs
