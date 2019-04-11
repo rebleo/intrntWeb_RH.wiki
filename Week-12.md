@@ -3,7 +3,7 @@
 * Express Templates
 * Web App Exercise
 ##### Assignment:
-In pairs, brainstorm an idea for a simple web app that takes in user input, communicates it to the server + then responds back to the user in some way. Using HTML forms, Express, HTTP GET +/ or POST requests + JSON data structure run your app from a local open port on your machine. You will have time in class on Thursday to continue work. Once everyone is done, we will quickly look at + user test each groups work. Then please zip your entire project folder + put on the class flash drive. 
+In pairs, brainstorm an idea for a simple web app that takes in user input, communicates it to the server + then responds back to the user in some way. Using HTML forms, Express, HTTP GET +/ or POST requests + JSON data structure run your app from a local open port on your machine. You will have time in class on Thursday to continue work. Once everyone is done, we will quickly look at + user test each groups work. Then please zip your entire project folder, sftp it to a directory in the public_html part of your server + post a like to the [url here](https://github.com/rebleo/intrntWeb_RH/wiki/Week-13#pair-programming-ejs-exercise).
 
 ##### Resources
 * [W3 - HTTP Protocol Parameters](https://www.w3.org/Protocols/rfc2616/rfc2616-sec3.html#sec3.7)
