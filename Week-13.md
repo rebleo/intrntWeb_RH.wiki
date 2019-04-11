@@ -2,9 +2,15 @@
 * Intro to final
 
 ##### Pair Programming EJS Exercise:
-* Group 1 Name
-*
-*
+* Group 1 - Azhar, Ruslan, MD + Ish
+* Group 1.5 - (?)
+* Group 2 - Kelly + George
+* Group 3 - Hannah + Steph
+* Group 4 - Sumaia + Bridget
+* Group 5 - Mike + John
+* Group 6 - Kevin + Judy 
+* Group 7 - Muen + Marc
+
 ##### Spring Break
 ##### Resources:
 * JS Libraries: 
