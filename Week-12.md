@@ -20,4 +20,5 @@ In pairs, brainstorm an idea for a simple web app that takes in user input, comm
 
 ##### Class 22 - Thursday April 11
 * Continue Working w/ yr Partner on Project
-* Look at + discuss everyone's project
+##### Assignment:
+* With your partner - finish your web app. Be prepared to show + discuss your work with the class on Monday. Zip /compress your project folder + host it at a URL on your storm server. [Post a link to the zip file here](https://github.com/rebleo/intrntWeb_RH/wiki/Week-13#pair-programming-ejs-exercise).
