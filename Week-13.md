@@ -1,9 +1,11 @@
 ##### Class 24 - Monday April 15
 * Intro to final
 
-
+##### Pair Programming EJS Exercise:
+* Group 1 Name
+*
+*
 ##### Spring Break
-
 ##### Resources:
 * JS Libraries: 
   * [React](https://reactjs.org/) - for building user interfaces
