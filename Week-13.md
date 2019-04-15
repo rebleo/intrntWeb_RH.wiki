@@ -33,3 +33,4 @@
   * [Digital Ocean](https://www.digitalocean.com/) - easy to host + deploy node based web apps (go through github dev pack)
 
 ##### Class 25 - Thursday April 25
+* Go Over Project Proposals
