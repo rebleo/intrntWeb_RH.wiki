@@ -3,6 +3,7 @@
 * Intro to final
 
 ##### Pair Programming EJS Exercise:
+* [Rebecca Example](https://storm.cis.fordham.edu/~rleopold/week12/)
 * Group 1 - Azhar, Ruslan, MD + Ish(https://storm.cis.fordham.edu/~rkarimov/demoproject/demoproject.zip)
 * Group 1.5 - 
 * Group 2 - [Kelly + George](https://storm.cis.fordham.edu/~kljin/PairProjectZIPfile/)
