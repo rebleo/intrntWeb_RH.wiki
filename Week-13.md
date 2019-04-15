@@ -1,4 +1,5 @@
 ##### Class 24 - Monday April 15
+* Look at + Discuss Pair Programming Projects
 * Intro to final
 
 ##### Pair Programming EJS Exercise:
