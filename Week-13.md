@@ -5,7 +5,7 @@
 ##### Pair Programming EJS Exercise:
 * Group 1 - Azhar, Ruslan, MD + Ish(https://storm.cis.fordham.edu/~rkarimov/demoproject/demoproject.zip)
 * Group 1.5 - 
-* Group 2 - Kelly + George
+* Group 2 - [Kelly + George](https://storm.cis.fordham.edu/~kljin/PairProjectZIPfile/)
 * Group 3 - Hannah + Steph
 * Group 4 - Sumaia + Bridget
 * Group 5 - Mike + John(https://storm.cis.fordham.edu/~mcasale7/week13/)
