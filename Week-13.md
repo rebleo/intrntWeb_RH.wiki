@@ -9,7 +9,7 @@
 * Group 2 - [Kelly + George](https://storm.cis.fordham.edu/~kljin/PairProjectZIPfile/)
 * Group 3 - Hannah + Steph
 * Group 4 - Sumaia + Bridget
-* Group 5 - Mike + John (https://storm.cis.fordham.edu/~mcasale7/week13/)
+* Group 5 - [Mike + John](https://storm.cis.fordham.edu/~mcasale7/week13/)
 * Group 6 - Kevin + Judy 
 * Group 7 - Muen + Marc
 * Group 8 - Briana + Ashley(https://storm.cis.fordham.edu/~bwhelan/webprogramming/myapp/viewer/)
