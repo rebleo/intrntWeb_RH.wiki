@@ -1,6 +1,6 @@
 ##### Class 24 - Monday April 15
 * Look at + Discuss Pair Programming Projects
-* Intro to final
+* [Intro to final](https://github.com/rebleo/intrntWeb_RH/blob/master/week14/final.pdf
 
 ##### Pair Programming EJS Exercise:
 * [Rebecca Example](https://storm.cis.fordham.edu/~rleopold/week12/)
