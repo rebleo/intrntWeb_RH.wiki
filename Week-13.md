@@ -3,7 +3,7 @@
 * Intro to final
 
 ##### Pair Programming EJS Exercise:
-* Group 1 - Azhar, Ruslan, MD + Ish
+* Group 1 - Azhar, Ruslan, MD + Ish(https://storm.cis.fordham.edu/~rkarimov/demoproject/demoproject.zip)
 * Group 1.5 - 
 * Group 2 - Kelly + George
 * Group 3 - Hannah + Steph
