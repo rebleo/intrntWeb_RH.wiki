@@ -4,13 +4,14 @@
 
 ##### Pair Programming EJS Exercise:
 * Group 1 - Azhar, Ruslan, MD + Ish
-* Group 1.5 - Briana + Ashley
+* Group 1.5 - 
 * Group 2 - Kelly + George
 * Group 3 - Hannah + Steph
 * Group 4 - Sumaia + Bridget
 * Group 5 - Mike + John
 * Group 6 - Kevin + Judy 
 * Group 7 - Muen + Marc
+* Group 8 - Briana + Ashley
 ##### HW
 Create a proposal for your final project. Create sitemaps, wireframes and do any request research into libraries or APIs you would like to explore. Create a webpage for your proposal + post it by your [name below](https://github.com/rebleo/intrntWeb_RH/wiki/Week-13#final-project-proposals).
 
