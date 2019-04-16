@@ -11,8 +11,9 @@
 * Group 4 - [Sumaia + Bridget](http://storm.cis.fordham.edu/~bwhite/serverProject)
 * Group 5 - [Mike + John](https://storm.cis.fordham.edu/~mcasale7/week13/)
 * Group 6 - [Kevin + Judy](https://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/frontendbackend/Text%20to%20Emoji.zip) 
-* Group 7 - Muen + Marc
+* Group 7 - [Muen](https://storm.cis.fordham.edu/~muchen/cisc-3300/week13/)
 * Group 8 - [Briana + Ashley](https://storm.cis.fordham.edu/~bwhelan/webprogramming/)
+* Marc
 ##### HW
 Create a proposal for your final project. Create sitemaps, wireframes and do any request research into libraries or APIs you would like to explore. Create a webpage for your proposal + post it by your [name below](https://github.com/rebleo/intrntWeb_RH/wiki/Week-13#final-project-proposals).
 
