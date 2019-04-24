@@ -23,3 +23,21 @@ Create a proposal for your final project. Create sitemaps, wireframes and do any
 ##### Class 25 - Thursday April 25
 * Go Over Project Proposals
 ###### Final Project Proposals
+* Sumaia
+* Marc
+* Michael
+* Muen
+* Kevin
+* Ish
+* Azhar
+* Kelly
+* Ruslan
+* John
+* George
+* Judy
+* Stephanie
+* Ash
+* Hannah
+* Briana
+* Bridget
+* Md
