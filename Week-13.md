@@ -31,7 +31,7 @@ Create a proposal for your final project. Create sitemaps, wireframes and do any
 * Ish
 * Azhar
 * Kelly
-* Ruslan
+* [Ruslan](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/final_proposal/)
 * John
 * [George](https://storm.cis.fordham.edu/~gmakris/IntAndWeb/FinalProposal/)
 * [Judy](https://storm.cis.fordham.edu/~jmei/WebProjects/FinalProject/Concept/)
