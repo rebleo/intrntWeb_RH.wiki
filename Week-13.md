@@ -34,7 +34,7 @@ Create a proposal for your final project. Create sitemaps, wireframes and do any
 * Ruslan
 * John
 * George
-* Judy
+* [Judy] (https://storm.cis.fordham.edu/~jmei/WebProjects/FinalProject/Concept/)
 * Stephanie
 * Ash
 * Hannah
