@@ -35,7 +35,7 @@ Create a proposal for your final project. Create sitemaps, wireframes and do any
 * [John](https://storm.cis.fordham.edu/~jlacy/webProg/FinalWireframe/FinalWireframe.html)
 * [George](https://storm.cis.fordham.edu/~gmakris/IntAndWeb/FinalProposal/)
 * [Judy](https://storm.cis.fordham.edu/~jmei/WebProjects/FinalProject/Concept/)
-* Stephanie
+* [Stephanie](https://storm.cis.fordham.edu/~splaza2/cisc3300/week13.html)
 * Ash
 * [Hannah](https://storm.cis.fordham.edu/~htruelson/Internetweb/Final/finalProposal/)
 * [Briana](https://storm.cis.fordham.edu/~bwhelan/webprogramming/final%20project%20proposal%20/)
