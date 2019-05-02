@@ -1,4 +1,6 @@
-#### Make sure all your links are public + accessible outside any platform you may be logged into before considering your all components of your final project turned in!!
+##### [Final Prompt, Grade Breakdown + init() Schedule](https://github.com/rebleo/intrntWeb_LC/blob/master/week14/final.pdf)
+Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**. Your entire project should be zipped + sftp'd to a url on your public directory on your storm server. [Post a link to your project + documentation here.]
+##### Make sure all your links are public + accessible outside any platform you may be logged into before considering your all components of your final project turned in!!
 
 ##### Final Projects
 * Rebecca - [My Final Public URL](https://storm.cis.fordham.edu/~rleopold/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~rleopold/week12/) + [My Documentation](https://github.com/rebleo/intrntWeb_RH/blob/master/week14/final.pdf)
