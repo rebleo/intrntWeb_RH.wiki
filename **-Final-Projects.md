@@ -1,4 +1,4 @@
-##### [Final Prompt, Grade Breakdown + init() Schedule](https://github.com/rebleo/intrntWeb_LC/blob/master/week14/final.pdf)
+##### [Final Prompt, Grade Breakdown + init() Schedule](https://github.com/rebleo/intrntWeb_RH/blob/master/week14/final.pdf)
 Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**. Your entire project should be zipped + sftp'd to a url on your public directory on your storm server so that I can download it + run it locally. Post links to your project + documentation below. 
 ##### Make sure all your links are public + accessible outside any platform you may be logged into before considering your all components of your final project turned in!!
 
