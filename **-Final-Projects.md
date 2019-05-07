@@ -17,7 +17,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * George
 * Judy
 * Stephanie
-* Ash
+* Ash [My Final Zip](https://storm.cis.fordham.edu/~arivas/Final/) 
 * Hannah
 * Briana
 * Bridget
