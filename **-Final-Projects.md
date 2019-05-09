@@ -6,7 +6,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Rebecca - [My Final Public URL](https://storm.cis.fordham.edu/~rleopold/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~rleopold/week12/) + [My Documentation](https://github.com/rebleo/intrntWeb_RH/blob/master/week14/final.pdf)
 * Sumaia
 * Marc
-* Michael
+* Michael - [Final Blog](https://storm.cis.fordham.edu/~mcasale7/finalblog/)
 * Muen - [Final Project Blog (Documentation)](https://storm.cis.fordham.edu/~muchen/cisc-3300/final-project-blog/) | [Final Project Zip (need npm module elasticlunr to run)](https://storm.cis.fordham.edu/~muchen/cisc-3300/final-project.zip)
 * Kevin
 * Ish
