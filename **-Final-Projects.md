@@ -7,7 +7,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Sumaia
 * Marc
 * Michael
-* Muen
+* Muen - [Final Project Blog (Documentation)](https://storm.cis.fordham.edu/~muchen/cisc-3300/final-project-blog/) | [Final Project Zip](https://storm.cis.fordham.edu/~muchen/cisc-3300/final-project.zip)
 * Kevin
 * Ish
 * Azhar
