@@ -8,7 +8,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Marc
 * Michael - [Final Blog](https://storm.cis.fordham.edu/~mcasale7/finalblog/) + [Final Project](https://storm.cis.fordham.edu/~mcasale7/FinalProj/)
 * Muen - [Final Project Blog (Documentation)](https://storm.cis.fordham.edu/~muchen/cisc-3300/final-project-blog/) | [Final Project Zip (need npm module elasticlunr to run)](https://storm.cis.fordham.edu/~muchen/cisc-3300/final-project.zip)
-* Kevin - [Final Project URL](https://xo-with-ai.herokuapp.com/), [Final Project Zipped](https://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/final/) + [Documentation (README)](https://github.com/kevinho6/Xs-and-Os/blob/master/README.md)
+* Kevin - [Final Project URL](https://xo-with-ai.herokuapp.com/) + [Final Project Zipped](https://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/final/) + [Documentation (README)](https://github.com/kevinho6/Xs-and-Os/blob/master/README.md)
 * Ish
 * Azhar
 * Kelly - [My Final Public URL](https://storm.cis.fordham.edu/~kljin/kellys-music-collection/Viewer/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~kljin/FinalProjectZIP/) + [My Documentation](https://storm.cis.fordham.edu/~kljin/week13.html)
