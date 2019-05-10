@@ -15,7 +15,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Ruslan -[Final Website](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/final/)
 * John
 * George
-* Judy
+* Judy- [My Public URL](https://storm.cis.fordham.edu/~jmei/Final%20Project/Draft1/), [Zipped Filed](https://storm.cis.fordham.edu/~jmei/), [Documentation](https://storm.cis.fordham.edu/~jmei/final_response/)
 * Stephanie - [My Documentation](https://storm.cis.fordham.edu/~splaza2/cisc3300/finalblog.html)
 * Ash [My Final Zip](https://storm.cis.fordham.edu/~arivas/) 
 * Hannah
