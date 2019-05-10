@@ -16,7 +16,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * John -[Documentation and Blog](https://storm.cis.fordham.edu/~jlacy/webProg/Final/Final.html), [Zipped File](https://storm.cis.fordham.edu/~jlacy/Final/)
 * George
 * Judy- [My Public URL](https://storm.cis.fordham.edu/~jmei/Final%20Project/Draft1/), [Zipped Filed](https://storm.cis.fordham.edu/~jmei/), [Documentation](https://storm.cis.fordham.edu/~jmei/final_response/)
-* Stephanie - [My Documentation](https://storm.cis.fordham.edu/~splaza2/cisc3300/finalblog.html) [Zip](https://storm.cis.fordham.edu/~splaza2/cisc3300/final/finalcisc3300.zip)
+* Stephanie - [My Final Public URL](https://storm.cis.fordham.edu/~splaza2/cisc3300/intsite.html) [My Documentation](https://storm.cis.fordham.edu/~splaza2/cisc3300/finalblog.html) + [Zip](https://storm.cis.fordham.edu/~splaza2/cisc3300/final/finalcisc3300.zip)
 * Ash [My Final Zip](https://storm.cis.fordham.edu/~arivas/) 
 * Hannah
 * Briana
