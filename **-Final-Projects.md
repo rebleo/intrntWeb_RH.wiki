@@ -12,7 +12,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Ish
 * Azhar
 * Kelly - [My Final Public URL](https://storm.cis.fordham.edu/~kljin/kellys-music-collection/Viewer/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~kljin/FinalProjectZIP/) + [My Documentation](https://storm.cis.fordham.edu/~kljin/week13.html)
-* Ruslan -[Final Website](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/final/)
+* Ruslan -[Final Website](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/final/), [Final Zip](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/final/final.zip), [docs site](https://storm.cis.fordham.edu/~rkarimov/InternetWebProgramming/final/documentation/index.html)
 * John -[Documentation and Blog](https://storm.cis.fordham.edu/~jlacy/webProg/Final/Final.html), [Zipped File](https://storm.cis.fordham.edu/~jlacy/Final/)
 * George
 * Judy- [My Public URL](https://storm.cis.fordham.edu/~jmei/Final%20Project/Draft1/), [Zipped Filed](https://storm.cis.fordham.edu/~jmei/), [Documentation](https://storm.cis.fordham.edu/~jmei/final_response/)
