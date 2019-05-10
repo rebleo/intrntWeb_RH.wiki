@@ -5,7 +5,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 ##### Final Projects
 * Rebecca - [My Final Public URL](https://storm.cis.fordham.edu/~rleopold/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~rleopold/week12/) + [My Documentation](https://github.com/rebleo/intrntWeb_RH/blob/master/week14/final.pdf)
 * Sumaia
-* Marc
+* Marc - [Final Blog](https://storm.cis.fordham.edu/~mbedoya/Final/FinalBlogPost.html) + [Final Project](https://storm.cis.fordham.edu/~mbedoya/Final/Web%20Design%20Final.zip)
 * Michael - [Final Blog](https://storm.cis.fordham.edu/~mcasale7/finalblog/) + [Final Project](https://storm.cis.fordham.edu/~mcasale7/FinalProj/)
 * Muen - [Final Project Blog (Documentation)](https://storm.cis.fordham.edu/~muchen/cisc-3300/final-project-blog/) | [Final Project Zip (need npm module elasticlunr to run)](https://storm.cis.fordham.edu/~muchen/cisc-3300/final-project.zip)
 * Kevin - [Final Project URL (Please wait a few seconds for it to load)](https://xo-with-ai.herokuapp.com/) + [Final Project Zipped](https://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/final/tic-tac-toe.zip) + [Documentation (README)](https://github.com/kevinho6/Xs-and-Os/blob/master/README.md)
