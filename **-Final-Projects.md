@@ -18,7 +18,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Judy- [My Public URL](https://storm.cis.fordham.edu/~jmei/Final%20Project/Draft1/), [Zipped Filed](https://storm.cis.fordham.edu/~jmei/), [Documentation](https://storm.cis.fordham.edu/~jmei/final_response/)
 * Stephanie - [My Final Public URL](https://storm.cis.fordham.edu/~splaza2/cisc3300/intsite.html) + [My Documentation](https://storm.cis.fordham.edu/~splaza2/cisc3300/finalblog.html) + [Zip](https://storm.cis.fordham.edu/~splaza2/cisc3300/final/finalcisc3300.zip)
 * Ash [My Final Zip](https://storm.cis.fordham.edu/~arivas/) 
-* Hannah [Final Blog](https://storm.cis.fordham.edu/~htruelson/Internetweb/Final/FinalBlog/)
+* Hannah [Final Blog w/zip](https://storm.cis.fordham.edu/~htruelson/Internetweb/Final/FinalBlog/)
 * Briana [Final Blog](https://storm.cis.fordham.edu/~bwhelan/webprogramming/finalblog/untitled.html) + [Final Zip](https://storm.cis.fordham.edu/~bwhelan/webprogramming/myapp.zip)
 * Bridget [My Final Public URL](https://storm.cis.fordham.edu/~bwhite/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~bwhite/final.zip), + [My Documentation](https://storm.cis.fordham.edu/~bwhite/finalBlog.html)
 * Md [My Final Public URL](https://storm.cis.fordham.edu/~mdzaman/Rebecca%20Final/viewer/index.html), [Final Zip](https://storm.cis.fordham.edu/~mdzaman/Rebecca%20Final.zip), [Explanation](https://storm.cis.fordham.edu/~mdzaman/explain.html)
