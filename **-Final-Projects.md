@@ -21,4 +21,4 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Hannah
 * Briana [Final Blog](https://storm.cis.fordham.edu/~bwhelan/webprogramming/finalblog/untitled.html) + [Final Zip](https://storm.cis.fordham.edu/~bwhelan/webprogramming/myapp.zip)
 * Bridget [My Final Public URL](https://storm.cis.fordham.edu/~bwhite/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~bwhite/final.zip), + [My Documentation](https://storm.cis.fordham.edu/~bwhite/finalBlog.html)
-* Md [My Final Public URL] (https://storm.cis.fordham.edu/~mdzaman/Rebecca%20Final/viewer/kombos.html)
+* Md [My Final Public URL](https://storm.cis.fordham.edu/~mdzaman/Rebecca%20Final/viewer/kombos.html)
