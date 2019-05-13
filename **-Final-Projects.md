@@ -3,7 +3,6 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 ##### Make sure all your links are public + accessible outside any platform you may be logged into before considering your all components of your final project turned in!!
 
 ##### Final Projects
-* Rebecca - [My Final Public URL](https://storm.cis.fordham.edu/~rleopold/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~rleopold/week12/) + [My Documentation](https://github.com/rebleo/intrntWeb_RH/blob/master/week14/final.pdf)
 * Sumaia - [Final Website](https://storm.cis.fordham.edu/~suakhand/FINAL_PROJECT/) | [Final Zip](https://storm.cis.fordham.edu/~suakhand/FinalZip/FinalZip.zip) | [Final Blog](https://storm.cis.fordham.edu/~suakhand/FinalBlog/)
 * Marc - [Final Blog](https://storm.cis.fordham.edu/~mbedoya/Final/FinalBlogPost.html) + [Final Project](https://storm.cis.fordham.edu/~mbedoya/Final/Web%20Design%20Final.zip)
 * Michael - [Final Blog](https://storm.cis.fordham.edu/~mcasale7/finalblog/) + [Final Project](https://storm.cis.fordham.edu/~mcasale7/FinalProj/)
