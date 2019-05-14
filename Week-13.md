@@ -7,7 +7,7 @@
 * Group 1 - Azhar, Ruslan, MD + Ish(https://storm.cis.fordham.edu/~rkarimov/demoproject/demoproject.zip)
 * Group 1.5 - 
 * Group 2 - [Kelly + George](https://storm.cis.fordham.edu/~kljin/PairProjectZIPfile/)
-* Group 3 - [Hannah + Steph] (https://storm.cis.fordham.edu/~splaza2/cisc3300/cisc3300.zip)
+* Group 3 - [Hannah + Steph](https://storm.cis.fordham.edu/~splaza2/cisc3300/cisc3300.zip)
 * Group 4 - [Sumaia + Bridget](http://storm.cis.fordham.edu/~bwhite/serverProject)
 * Group 5 - [Mike + John](https://storm.cis.fordham.edu/~mcasale7/week13/)
 * Group 6 - [Kevin + Judy](https://storm.cis.fordham.edu/~kevinho/internet_and_web_programming/frontendbackend/Text%20to%20Emoji.zip) 
